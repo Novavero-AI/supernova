@@ -7,7 +7,7 @@ let
 in
 pkgs.rustPlatform.buildRustPackage {
   pname = "supernova";
-  version = "0.1.0";
+  version = "0.2.0";
   src = builtins.path {
     name = "supernova-source";
     path = ./.;
