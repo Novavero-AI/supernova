@@ -1,7 +1,7 @@
 let
   nova-pkgs = builtins.fetchTarball {
-    url = "https://github.com/Novavero-AI/nova-pkgs/archive/39a7917d6e6375f695c151f10edac6e43ddf748e.tar.gz";
-    sha256 = "sha256-U82/RHZbE7A1T/GlP6fUYbAVDGhNL9B+Ag2o9uMlIes=";
+    url = "https://github.com/Novavero-AI/nova-pkgs/archive/2d6517192bdfbc49eeda7af81ee29ed3982868c6.tar.gz";
+    sha256 = "sha256-oNcIijlOTH2UYreAHQ6qZgLHqA2gJfUoSv8M+64ZgVs=";
   };
   pkgs = import nova-pkgs { };
 in
