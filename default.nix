@@ -14,6 +14,5 @@ pkgs.rustPlatform.buildRustPackage {
     filter = path: type: !(builtins.elem (baseNameOf path) [ "target" "result" ".git" ]);
   };
   cargoLock.lockFile = ./Cargo.lock;
-  buildInputs = [ pkgs.zlib ];
   doCheck = true;
 }
