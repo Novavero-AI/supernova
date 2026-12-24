@@ -1,7 +1,7 @@
 let
   nova-pkgs = builtins.fetchTarball {
-    url = "https://github.com/Novavero-AI/nova-pkgs/archive/0ed2c6e7e1fefb022618ecd8bc21c23dd2275e08.tar.gz";
-    sha256 = "sha256-B949ZQra9EqY2izZCHynrFNiBs3d9J3QvTm7MUir84Q=";
+    url = "https://github.com/Novavero-AI/nova-pkgs/archive/ec3fc28d50828e79c44a0ce3b02eb8337ee2f72b.tar.gz";
+    sha256 = "sha256-puTQD1nKRp7mKc3aYhf2pKgJvB6XFnPCZx4Ooa+RykU=";
   };
   pkgs = import nova-pkgs { };
 in
@@ -14,4 +14,6 @@ pkgs.rustPlatform.buildRustPackage {
     filter = path: type: !(builtins.elem (baseNameOf path) [ "target" "result" ".git" ]);
   };
   cargoLock.lockFile = ./Cargo.lock;
+  buildInputs = [ pkgs.zlib ];
+  doCheck = true;
 }
