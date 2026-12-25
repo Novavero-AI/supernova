@@ -14,8 +14,9 @@ nova-nix build --expr 'import (builtins.fetchTarball "https://github.com/Novaver
 .\result\bin\supernova
 ```
 
-From a clone, `nova-nix build .` builds the checkout. In `v2`, q or Esc quits
-and any other key skips to the end, where space or Enter plays it again.
+From a clone, `nova-nix build .` builds the checkout, with nova-nix 0.16 or
+later. In `v2`, q or Esc quits and any other key skips to the end, where space or
+Enter plays it again.
 
 ## License
 
