@@ -13,9 +13,9 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: Novavero-AI/install-nova-nix@5999d45872e188b347a5ed5912568e48f544a593 # v1.8.1
+      - uses: Novavero-AI/install-nova-nix@db74ff80f4aa9e84f9db9f3416ebf31d62fcd9d4 # v1.11.1
         with:
-          version: 0.18.0.0
+          version: 0.27.0.0
       - run: nova-nix build .
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
